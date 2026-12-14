@@ -1,0 +1,16 @@
+LUNES#09:00#10:30#Revisión equipo profesor#LAB01
+MARTES#25:00#26:00#Revisión iluminación#LAB02
+MIERCOLES#16:00#15:00#Revisión proyector#LAB03
+
+JUEVES#17:00#18:00##LAB02
+VIERNES#10:00-11:30#Resolución incidencia#LAB11
+SABADO#09:00#10:30#Resolución incidencia#LAB12
+LUNES#08:00#09:00#Revisión aire acondicionado#LAB03
+MARTES#10:00#11:00#Revisión ordenador profesor#LAB04
+MIERCOLES#14:00#15:00#Revisión ordenadores alumnos#LAB05
+JUEVES#16:00#17:00#Revisión proyector#LAB003
+VIERNES#18:00#19:00#Instalación de software#LAB04
+SABADO#20:00#21:00#Revisión proyector#
+DOMINGO#09:00#10:00#Instalación de software#LAB13
+LUNES#11:00#12:00#Análisis de antivirus#LAB02
+MARTES#09:00#10:30#Reinstalación del software de todos los equipos de los alumnos, excepto el EQ01002, además del escaneado de los discos duros, verificación de red. También se deberá comprobarla correcta ejecución de todo el software para la realización de las prácticas.#LAB003

@@ -1,0 +1,11 @@
+LUNES#09:00#10:30#Revisión equipos alumnos#LAB01
+LUNES#11:00#12:00#Revisión proyector#LAB02
+MARTES#08:30#10:00#Revisión aire acondicionado#LAB01
+MARTES#16:00#17:30#Revisión red y wifi#LAB12
+MIERCOLES#09:00#10:00#Resolución incidencias#LAB01
+MIÉRCOLES#18:00#19:30#Reinstalación de software#LAB03
+JUEVES#07:00#08:30#Revisión de equipo profesor#LAB02
+JUEVES#17:00#18:00#Actualización SO equipos#LAB03
+VIERNES#10:00#11:30#Revisión iluminación#LAB02
+VIERNES#19:00#20:00#Resolución incidencias#LAB11
+SABADO#09:00#10:30#Revisión red y wifi#LAB03
