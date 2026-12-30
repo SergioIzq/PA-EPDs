@@ -1,0 +1,25 @@
+EPD 9 - Ejercicio 1
+
+INSTALACIÓN
+1. Importar epd09.sql en phpMyAdmin (crea la base de datos "epd09"; si ya existe, la reemplaza).
+2. Copiar la carpeta en htdocs y abrir login.php.
+Los datos de conexión (usuario root sin contraseña) están al principio de conexion.php.
+
+USUARIOS DE PRUEBA (contraseña de todos: Clave1234)
+- Administrador: admin@epd.es
+- Coaches: lidia@epd.es, carlos@epd.es
+- Clientes: eva@epd.es, jose@epd.es, ana@epd.es, pablo@epd.es
+
+PÁGINAS ADICIONALES
+No se ha añadido ninguna página PHP aparte de las del enunciado. Solo se añade estilos.css.
+
+DECISIONES
+- El nombre de usuario es el correo electrónico, porque la tabla "usuario" no tiene otro campo para ello.
+- Quien se registra queda sin rol y no puede entrar hasta que un administrador se lo asigna en usuarios.php.
+- Los clientes de un coach son los que tienen algún hábito con él. Un coach puede asignar un hábito a cualquier
+  cliente, y a partir de ese momento pasa a ser cliente suyo.
+- Los coaches pueden eliminar hábitos, como indica la matriz CRUD (la tarea 7 solo menciona a los administradores).
+- Las altas, bajas y modificaciones de hábitos quedan pendientes en la sesión y se aplican todas juntas al
+  confirmarlas en gestion.php.
+- No se puede eliminar un usuario con hábitos asociados; antes hay que eliminar sus hábitos.
+- La tabla "rol" tiene 3 registros y no 11, porque el enunciado solo define tres roles.
