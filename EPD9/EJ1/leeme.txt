@@ -1,0 +1,36 @@
+EPD 9 - Ejercicio 1
+
+INSTALACIÓN
+1. Para una instalación nueva, importar epd9.sql desde phpMyAdmin.
+2. Copiar EJ1 en htdocs e iniciar Apache y MariaDB en XAMPP.
+3. Abrir http://localhost/EJ1/index.php.
+
+La conexión se configura en conexion.php (localhost, root sin contraseña).
+
+
+CUENTAS DE PRUEBA
+Administrador    admin@example.com
+Coach            coach@example.com
+Segundo coach    coach2@example.com
+Cliente          cliente@example.com
+
+Contraseña de prueba para todas las cuentas: Habitos9!
+
+ARCHIVOS
+Se utilizan únicamente las nueve páginas PHP del enunciado. estilos.css
+contiene los estilos elásticos y epd9.sql incluye las tablas y sus datos.
+
+ACLARACIONES
+- El administrador asigna el rol desde Usuarios > Ver registros pendientes
+  de asignar > Actualizar. Los administradores se crean en la base de datos.
+- La tabla rol contiene once registros para cumplir el mínimo solicitado.
+  Solo cliente, coach y administrador tienen acceso según la matriz CRUD.
+- Cada coach gestiona a los clientes con hábitos a su cargo. Mientras un
+  cliente no tenga hábitos, se consulta quién lo creó en el registro de
+  alta de la tabla log. La marca final [alta:idCoach:idCliente] permite
+  identificar a ambos aunque se cierre la sesión. También se reconocen
+  las altas anteriores sin esa marca. Es necesario conservar el log.
+- El administrador puede asignar el primer hábito a un cliente que se
+  haya registrado por su cuenta.
+- Las operaciones sobre hábitos se confirman en gestion.php. Al salir
+  se descartan únicamente los cambios pendientes de confirmación.
