@@ -42,7 +42,8 @@ CREATE TABLE epd09.log (
     descripcion TEXT(1000) NOT NULL
 );
 
-INSERT INTO epd09.rol (nombre) VALUES ('Cliente'), ('Coach'), ('Administrador');
+INSERT INTO epd09.rol (nombre) VALUES ('Cliente'), ('Coach'), ('Administrador'), ('Nutricionista'),
+    ('Fisioterapeuta'), ('Psicólogo'), ('Recepcionista'), ('Monitor'), ('Médico'), ('Enfermero'), ('Voluntario');
 
 INSERT INTO epd09.tipo (nombre) VALUES ('Caminar'), ('Estirar'), ('Gimnasia'), ('Meditar'), ('Leer'), ('Socializar'),
     ('Escuchar música'), ('Videojuegos'), ('Nadar'), ('Yoga'), ('Bicicleta');

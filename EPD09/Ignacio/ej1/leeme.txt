@@ -22,4 +22,5 @@ DECISIONES
 - Las altas, bajas y modificaciones de hábitos quedan pendientes en la sesión y se aplican todas juntas al
   confirmarlas en gestion.php.
 - No se puede eliminar un usuario con hábitos asociados; antes hay que eliminar sus hábitos.
-- La tabla "rol" tiene 3 registros y no 11, porque el enunciado solo define tres roles.
+- La aplicación solo usa los roles Cliente, Coach y Administrador. Los otros 8 de la tabla "rol" están para cumplir
+  el mínimo de 11 registros y no se pueden asignar desde la aplicación.
